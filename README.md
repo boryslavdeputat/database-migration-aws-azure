@@ -7,6 +7,10 @@
 
 Database migration strategies to **AWS** and **Azure**: DMS/SCT, Azure DMS, homogeneous vs heterogeneous, cutover patterns.
 
+## 2027 update
+
+In 2027 a database migration often moves an AI data estate, not only tables: pgvector targets, live RAG corpora, and embeddings that may need regeneration when a model or dimension changes. This update covers online corpus migration, embedding regeneration planning and cost, current DMS and SCT practice, and cutover validation for AI consumers using a golden set. See [docs/2027-update.md](docs/2027-update.md).
+
 ## Docs
 
 - `docs/HOMOGENEOUS.md`
